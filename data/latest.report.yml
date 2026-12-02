@@ -7,7 +7,7 @@ about:
   latestVersion: "dsh-v0.2.3-alpha.3"
   latestRelease: ""
   latestPrerelease: "dsh-v0.2.3-alpha.3"
-  collectedAt: 2026-12-01T16:28:54Z
+  collectedAt: 2026-12-02T21:26:53Z
 timeline:
   created: 2026-08-13
   lastCommit: 2026-11-28
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 
   lastPrerelease: 2026-11-28
 popularity:
-  star: 289636
+  star: 290143
   watcher: 1183
-  fork: 36268
+  fork: 36353
   release: 44
   contributor: 63
   pullRequest: 0
@@ -40,7 +40,7 @@ language:
 totalBytes: 92100213
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 9
     mergedPR: 0
     openPR: 0
@@ -48,7 +48,7 @@ recent:
     openIssue: 0
     commit: 3343
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 20
     mergedPR: 0
     openPR: 0
@@ -56,15 +56,15 @@ recent:
     openIssue: 0
     commit: 8013
   last90d:
-    since: 2026-09-02
-    release: 36
+    since: 2026-09-03
+    release: 35
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 13074
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 44
     mergedPR: 0
     openPR: 0
@@ -72,7 +72,7 @@ recent:
     openIssue: 0
     commit: 28321
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 44
     mergedPR: 0
     openPR: 0
@@ -80,7 +80,7 @@ recent:
     openIssue: 0
     commit: 28321
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 44
     mergedPR: 0
     openPR: 0
@@ -96,7 +96,7 @@ total:
   commit: 30122
 ---
 path: /home/runner/.x-repo/github.com/deepseek-ai/deepseek-harness
-collectedAt: 2026-12-01T16:30:11Z
+collectedAt: 2026-12-02T21:28:02Z
 loc:
   TypeScript:
     code: 1315329
