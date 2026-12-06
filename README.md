@@ -14,15 +14,15 @@ x install deepseek-harness
 
 ## Code insight
 
-Total: **1,947,301** lines of code across **15056** files in the top 5 languages.
+Total: **2,024,485** lines of code across **15593** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,315,329 | 183,741 | 113,874 | 7465 |
-| Json | 220,459 | 0 | 7 | 4392 |
-| Tsx | 213,787 | 20,899 | 16,309 | 1012 |
-| Yaml | 94,240 | 5,174 | 3,966 | 1895 |
-| Css | 37,867 | 3,458 | 5,773 | 292 |
+| TypeScript | 1,366,740 | 193,778 | 118,453 | 7761 |
+| Json | 228,795 | 0 | 7 | 4542 |
+| Tsx | 223,158 | 22,235 | 17,082 | 1043 |
+| Yaml | 97,926 | 5,366 | 4,015 | 1948 |
+| Css | 39,399 | 3,783 | 6,034 | 299 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **1,947,301** lines of code across **15056** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `dsh-v0.2.3-alpha.3`
-- **Last commit**: 2026-11-28
+- **Latest**: `dsh-v0.2.3-alpha.4`
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
-- **Stars**: 291,063 · **Forks**: 36,519 · **Open issues**: 0 · **Contributors**: 63
+- **Stars**: 291,359 · **Forks**: 36,569 · **Open issues**: 0 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 30122
+- **Releases**: 45 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 30859
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 7 | 0 | 0 | 0 | 0 | 3343 |
-| last60d | 2026-10-06 | 19 | 0 | 0 | 0 | 0 | 8013 |
-| 90d | 2026-09-06 | 33 | 0 | 0 | 0 | 0 | 13074 |
-| last180d | 2026-06-08 | 44 | 0 | 0 | 0 | 0 | 28321 |
-| 360d | 2025-12-10 | 44 | 0 | 0 | 0 | 0 | 28321 |
-| last720d | 2024-12-15 | 44 | 0 | 0 | 0 | 0 | 30122 |
+| 30d | 2026-11-06 | 8 | 0 | 0 | 0 | 0 | 3019 |
+| last60d | 2026-10-07 | 20 | 0 | 0 | 0 | 0 | 8083 |
+| 90d | 2026-09-07 | 34 | 0 | 0 | 0 | 0 | 12459 |
+| last180d | 2026-06-09 | 45 | 0 | 0 | 0 | 0 | 29049 |
+| 360d | 2025-12-11 | 45 | 0 | 0 | 0 | 0 | 29150 |
+| last720d | 2024-12-16 | 45 | 0 | 0 | 0 | 0 | 30859 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for deepseek-harness lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:44:39Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:23:32Z._
