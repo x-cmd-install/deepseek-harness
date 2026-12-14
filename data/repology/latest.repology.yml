@@ -4,7 +4,7 @@
   visiblename: deepseek-harness-bin
   version: 0.2.2rc5
   origversion: 0.2.2rc.5-1
-  status: devel
+  status: outdated
   summary: DeepSeek Harness CLI and agent harness
   maintainers:
     - aromatic@aur
@@ -26,16 +26,28 @@
 - repo: homebrew_casks
   srcname: deepseek-harness
   visiblename: DeepSeek Harness
-  version: 0.2.3-alpha2
-  origversion: 0.2.3-alpha.2
+  version: 0.3.0-rc1
+  origversion: 0.3.0-rc.1
   status: untrusted
   summary: Plugin-based AI agent desktop application
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: deepseek-harness
   visiblename: deepseek-harness
   version: 0.2.2-rc3
   origversion: 0.2.2-rc.3
   status: outdated
+  summary: AI agent harness with a plugin-based architecture
+  maintainers:
+    - dietrich@daroch.me
+    - nixos@tlvince.com
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: deepseek-harness
+  visiblename: deepseek-harness
+  version: 0.2.3-alpha4
+  origversion: 0.2.3-alpha.4
+  status: devel
   summary: AI agent harness with a plugin-based architecture
   maintainers:
     - dietrich@daroch.me
@@ -68,8 +80,8 @@
     - deepseek-harness-debuginfo
     - deepseek-harness-debugsource
   visiblename: deepseek-harness
-  version: 0.2.2~rc3
-  origversion: 0.2.2~rc.3-6
+  version: 0.2.2~rc5
+  origversion: 0.2.2~rc.5-1
   status: outdated
   summary: Agent harness by DeepSeek with a local Web UI
   maintainers:
