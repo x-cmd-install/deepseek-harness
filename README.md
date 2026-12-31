@@ -37,7 +37,7 @@ Total: **2,192,367** lines of code across **16769** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 302,545 · **Forks**: 38,142 · **Open issues**: 0 · **Contributors**: 72
+- **Stars**: 303,101 · **Forks**: 38,209 · **Open issues**: 0 · **Contributors**: 72
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **2,192,367** lines of code across **16769** files in the top 5 languages
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 13 | 0 | 0 | 0 | 0 | 2396 |
-| last60d | 2026-10-31 | 22 | 0 | 0 | 0 | 0 | 7195 |
-| 90d | 2026-10-01 | 33 | 0 | 0 | 0 | 0 | 11623 |
-| last180d | 2026-07-03 | 57 | 0 | 0 | 0 | 0 | 30562 |
-| 360d | 2026-01-04 | 57 | 0 | 0 | 0 | 0 | 31660 |
-| last720d | 2025-01-09 | 57 | 0 | 0 | 0 | 0 | 33282 |
+| 30d | 2026-12-01 | 13 | 0 | 0 | 0 | 0 | 2396 |
+| last60d | 2026-11-01 | 22 | 0 | 0 | 0 | 0 | 7195 |
+| 90d | 2026-10-02 | 33 | 0 | 0 | 0 | 0 | 11623 |
+| last180d | 2026-07-04 | 57 | 0 | 0 | 0 | 0 | 30562 |
+| 360d | 2026-01-05 | 57 | 0 | 0 | 0 | 0 | 31660 |
+| last720d | 2025-01-10 | 57 | 0 | 0 | 0 | 0 | 33282 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for deepseek-harness lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:16:16Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:10:15Z._
