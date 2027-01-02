@@ -2,33 +2,33 @@ about:
   description: "DeepSeek Harness: Everything is a Plugin."
   license: MIT
   homepage: https://deepseek.com/harness
-  head: c66d095
+  head: 361c7c0
   archived: false
-  latestVersion: "dsh-v0.4.1-alpha.1"
+  latestVersion: "dsh-v0.4.1-alpha.2"
   latestRelease: ""
-  latestPrerelease: "dsh-v0.4.1-alpha.1"
-  collectedAt: 2027-01-01T06:40:04Z
+  latestPrerelease: "dsh-v0.4.1-alpha.2"
+  collectedAt: 2027-01-02T06:03:12Z
 timeline:
   created: 2026-08-13
-  lastCommit: 2026-12-29
-  lastVersion: 2026-12-29
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
   lastRelease: 
-  lastPrerelease: 2026-12-29
+  lastPrerelease: 2027-01-01
 popularity:
-  star: 303479
-  watcher: 1249
-  fork: 38257
-  release: 57
+  star: 303859
+  watcher: 1250
+  fork: 38307
+  release: 58
   contributor: 72
   pullRequest: 0
   issue: 0
 language:
-  TypeScript: 98977491
-  CSS: 1404430
+  TypeScript: 99775531
+  CSS: 1418888
   Swift: 1189491
   Python: 984353
-  JavaScript: 780828
-  C#: 669959
+  JavaScript: 781016
+  C#: 672417
   C++: 534784
   PowerShell: 280053
   NSIS: 52344
@@ -40,100 +40,100 @@ language:
   HLSL: 1277
   Batchfile: 1262
   Makefile: 1198
-totalBytes: 105018302
+totalBytes: 105833446
 recent:
   last30d:
-    since: 2026-12-02
-    release: 13
+    since: 2026-12-03
+    release: 14
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 2396
+    commit: 2778
   last60d:
-    since: 2026-11-02
-    release: 22
+    since: 2026-11-03
+    release: 23
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 7195
+    commit: 7577
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 33
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 11623
+    commit: 12005
   last180d:
-    since: 2026-07-05
-    release: 57
+    since: 2026-07-06
+    release: 58
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 30562
+    commit: 30944
   last360d:
-    since: 2026-01-06
-    release: 57
+    since: 2026-01-07
+    release: 58
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 31660
+    commit: 32042
   last720d:
-    since: 2025-01-11
-    release: 57
+    since: 2025-01-12
+    release: 58
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 33282
+    commit: 33662
 total:
-  release: 57
+  release: 58
   mergedPR: 0
   openPR: 0
   closedIssue: 0
   openIssue: 0
-  commit: 33282
+  commit: 33662
 ---
 path: /home/runner/.x-repo/github.com/deepseek-ai/deepseek-harness
-collectedAt: 2027-01-01T06:41:34Z
+collectedAt: 2027-01-02T06:06:04Z
 loc:
   TypeScript:
-    code: 1507326
-    comments: 207797
-    blanks: 129609
-    files: 8435
+    code: 1518579
+    comments: 209217
+    blanks: 130509
+    files: 8466
   Tsx:
-    code: 248492
-    comments: 24219
-    blanks: 19043
-    files: 1135
+    code: 251685
+    comments: 24485
+    blanks: 19324
+    files: 1142
   Json:
-    code: 201162
+    code: 204588
     comments: 0
     blanks: 7
-    files: 4791
+    files: 4794
   Yaml:
-    code: 102419
-    comments: 5920
-    blanks: 4173
-    files: 2079
+    code: 102737
+    comments: 5972
+    blanks: 4176
+    files: 2094
   Css:
-    code: 45838
-    comments: 4106
-    blanks: 6716
-    files: 329
+    code: 46227
+    comments: 4176
+    blanks: 6778
+    files: 330
   Swift:
     code: 20486
     comments: 826
     blanks: 1417
     files: 129
   JavaScript:
-    code: 19246
-    comments: 2162
+    code: 19243
+    comments: 2160
     blanks: 1075
     files: 322
   Python:
@@ -142,9 +142,9 @@ loc:
     blanks: 2058
     files: 86
   CSharp:
-    code: 11640
-    comments: 521
-    blanks: 932
+    code: 11677
+    comments: 523
+    blanks: 938
     files: 80
   Cpp:
     code: 7129
@@ -238,18 +238,18 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 254812
-    blanks: 108119
-    files: 3173
+    comments: 252819
+    blanks: 108635
+    files: 3200
   Text:
     code: 0
-    comments: 2502
+    comments: 2503
     blanks: 72
     files: 316
 total:
-  code: 2206394
-  comments: 505417
-  blanks: 274368
-  files: 21252
+  code: 2225083
+  comments: 505233
+  blanks: 276136
+  files: 21336
 ---
 

@@ -1,0 +1,256 @@
+about:
+  description: "DeepSeek Harness: Everything is a Plugin."
+  license: MIT
+  homepage: https://deepseek.com/harness
+  head: 361c7c0
+  archived: false
+  latestVersion: "dsh-v0.4.1-alpha.2"
+  latestRelease: ""
+  latestPrerelease: "dsh-v0.4.1-alpha.2"
+  collectedAt: 2027-01-02T06:03:12Z
+timeline:
+  created: 2026-08-13
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 
+  lastPrerelease: 2027-01-01
+popularity:
+  star: 303859
+  watcher: 1250
+  fork: 38307
+  release: 58
+  contributor: 72
+  pullRequest: 0
+  issue: 0
+language:
+  TypeScript: 99775531
+  CSS: 1418888
+  Swift: 1189491
+  Python: 984353
+  JavaScript: 781016
+  C#: 672417
+  C++: 534784
+  PowerShell: 280053
+  NSIS: 52344
+  HTML: 49413
+  Shell: 39276
+  C: 35081
+  Assembly: 15639
+  Metal: 1423
+  HLSL: 1277
+  Batchfile: 1262
+  Makefile: 1198
+totalBytes: 105833446
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 14
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 2778
+  last60d:
+    since: 2026-11-03
+    release: 23
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 7577
+  last90d:
+    since: 2026-10-04
+    release: 33
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 12005
+  last180d:
+    since: 2026-07-06
+    release: 58
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 30944
+  last360d:
+    since: 2026-01-07
+    release: 58
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 32042
+  last720d:
+    since: 2025-01-12
+    release: 58
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 33662
+total:
+  release: 58
+  mergedPR: 0
+  openPR: 0
+  closedIssue: 0
+  openIssue: 0
+  commit: 33662
+---
+path: /home/runner/.x-repo/github.com/deepseek-ai/deepseek-harness
+collectedAt: 2027-01-02T06:06:04Z
+loc:
+  TypeScript:
+    code: 1518579
+    comments: 209217
+    blanks: 130509
+    files: 8466
+  Tsx:
+    code: 251685
+    comments: 24485
+    blanks: 19324
+    files: 1142
+  Json:
+    code: 204588
+    comments: 0
+    blanks: 7
+    files: 4794
+  Yaml:
+    code: 102737
+    comments: 5972
+    blanks: 4176
+    files: 2094
+  Css:
+    code: 46227
+    comments: 4176
+    blanks: 6778
+    files: 330
+  Swift:
+    code: 20486
+    comments: 826
+    blanks: 1417
+    files: 129
+  JavaScript:
+    code: 19243
+    comments: 2160
+    blanks: 1075
+    files: 322
+  Python:
+    code: 17167
+    comments: 131
+    blanks: 2058
+    files: 86
+  CSharp:
+    code: 11677
+    comments: 523
+    blanks: 938
+    files: 80
+  Cpp:
+    code: 7129
+    comments: 573
+    blanks: 318
+    files: 32
+  PowerShell:
+    code: 4371
+    comments: 249
+    blanks: 63
+    files: 38
+  CHeader:
+    code: 2498
+    comments: 346
+    blanks: 176
+    files: 25
+  Svg:
+    code: 1541
+    comments: 105
+    blanks: 94
+    files: 131
+  Sh:
+    code: 699
+    comments: 147
+    blanks: 55
+    files: 17
+  Sql:
+    code: 486
+    comments: 156
+    blanks: 51
+    files: 88
+  Bitbake:
+    code: 468
+    comments: 0
+    blanks: 11
+    files: 2
+  AssemblyGAS:
+    code: 451
+    comments: 15
+    blanks: 19
+    files: 4
+  C:
+    code: 400
+    comments: 112
+    blanks: 43
+    files: 4
+  Html:
+    code: 210
+    comments: 5
+    blanks: 0
+    files: 17
+  MsBuild:
+    code: 162
+    comments: 2
+    blanks: 25
+    files: 9
+  Toml:
+    code: 62
+    comments: 5
+    blanks: 13
+    files: 2
+  Metal:
+    code: 28
+    comments: 1
+    blanks: 3
+    files: 1
+  Hlsl:
+    code: 26
+    comments: 0
+    blanks: 4
+    files: 1
+  Batch:
+    code: 25
+    comments: 0
+    blanks: 0
+    files: 3
+  Makefile:
+    code: 25
+    comments: 2
+    blanks: 8
+    files: 1
+  Dockerfile:
+    code: 7
+    comments: 1
+    blanks: 0
+    files: 1
+  Ini:
+    code: 3
+    comments: 2
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 252819
+    blanks: 108635
+    files: 3200
+  Text:
+    code: 0
+    comments: 2503
+    blanks: 72
+    files: 316
+total:
+  code: 2225083
+  comments: 505233
+  blanks: 276136
+  files: 21336
+---
+
+---
